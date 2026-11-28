@@ -1,0 +1,6 @@
+{
+  "name": "Smart Shikkha AI",
+  "description": "Bilingual Bengali and English AI educational Android app for Class 1 to 10 students featuring an AI Teacher, interactive AI Quiz, step-by-step Math Solver, subject lessons, and progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
